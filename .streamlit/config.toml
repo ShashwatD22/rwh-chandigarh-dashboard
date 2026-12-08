@@ -1,11 +1,4 @@
 [theme]
-base = "light"
-primaryColor = "#0d7480"
-backgroundColor = "#f7f9fa"
-secondaryBackgroundColor = "#ecf0f2"
-textColor = "#1f3038"
-linkColor = "#0d7480"
-borderColor = "#d3dce0"
 showWidgetBorder = true
 baseRadius = "0.5rem"
 baseFontSize = 15
@@ -13,7 +6,26 @@ font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;60
 headingFontWeights = [600, 600, 600, 500, 500, 500]
 headingFontSizes = ["1.9rem", "1.35rem", "1.1rem"]
 codeFont = "monospace"
-dataframeHeaderBackgroundColor = "#ecf0f2"
+
+# Light: soft grey page, white panels with a pale teal tint, teal accent.
+[theme.light]
+primaryColor = "#0d7480"
+backgroundColor = "#eef2f4"
+secondaryBackgroundColor = "#dcebed"
+textColor = "#1f3038"
+linkColor = "#0d7480"
+borderColor = "#c3d3d8"
+dataframeHeaderBackgroundColor = "#dcebed"
+
+# Dark: grey (not black) page, lighter grey panels, brighter teal accent.
+[theme.dark]
+primaryColor = "#4fb3bd"
+backgroundColor = "#2a2f33"
+secondaryBackgroundColor = "#363d42"
+textColor = "#e4eaec"
+linkColor = "#7fcdd4"
+borderColor = "#4a545a"
+dataframeHeaderBackgroundColor = "#363d42"
 
 [client]
 toolbarMode = "minimal"

@@ -10,25 +10,31 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Rooftop rainwater tank designer, Chandigarh", page_icon="💧", layout="wide", initial_sidebar_state="collapsed")
 CSV = "chandigarh_30years_rainfall_30.77_76.79.csv"; RES = "results_final.json"
-# One palette for the whole app: slate ink, teal accent (water), red only for the worst year.
-INK, TEAL, TEAL_L, RED, AMBER, GREY = "#1f3038", "#0d7480", "#7fb9bf", "#b23a32", "#c27a1a", "#7a8a91"
-BLUE, GREEN, ORANGE = TEAL, "#2f7d4f", AMBER
-plt.rcParams.update({"axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.alpha": .22, "grid.color": "#9aa8ae",
-                     "font.size": 9, "font.family": "DejaVu Sans", "axes.edgecolor": "#9aa8ae", "axes.labelcolor": INK, "xtick.color": INK,
-                     "ytick.color": INK, "text.color": INK, "axes.titleweight": "normal", "axes.titlesize": 9.5, "figure.facecolor": "white",
-                     "axes.facecolor": "white", "legend.frameon": False})
+# One palette for the whole app: teal accent (water), red only for the worst year. Charts follow the light or dark theme.
+DARK = (st.context.theme.type == "dark") if getattr(st.context, "theme", None) else False
+if DARK:
+    INK, PANEL, GRIDC, TEAL, TEAL_L, RED, AMBER, GREY = "#e4eaec", "#30363a", "#6f7c82", "#4fb3bd", "#2f7f88", "#e0685f", "#e0a04a", "#9aa8ae"
+else:
+    INK, PANEL, GRIDC, TEAL, TEAL_L, RED, AMBER, GREY = "#1f3038", "#ffffff", "#9aa8ae", "#0d7480", "#7fb9bf", "#b23a32", "#c27a1a", "#7a8a91"
+BLUE, GREEN, ORANGE = TEAL, ("#5cbf83" if DARK else "#2f7d4f"), AMBER
+plt.rcParams.update({"axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.alpha": .25, "grid.color": GRIDC,
+                     "font.size": 9, "font.family": "DejaVu Sans", "axes.edgecolor": GRIDC, "axes.labelcolor": INK, "xtick.color": INK,
+                     "ytick.color": INK, "text.color": INK, "axes.titleweight": "normal", "axes.titlesize": 9.5, "figure.facecolor": PANEL,
+                     "axes.facecolor": PANEL, "legend.frameon": False, "lines.color": INK})
 
 st.markdown("""<style>
 .block-container {max-width: 1180px; padding-top: 2.2rem; padding-bottom: 3rem;}
-[data-testid="stMetric"] {background: #ffffff; border: 1px solid #d3dce0; border-radius: .5rem; padding: .75rem 1rem;}
-[data-testid="stMetricLabel"] p {font-size: .85rem; color: #4a5d65;}
+/* second, light accent: a pale teal tint on the input panel and result cards (works on light and dark) */
+.st-key-inputs {background: rgba(13,116,128,.07);}
+[data-testid="stMetric"] {background: rgba(13,116,128,.09); border: 1px solid rgba(13,116,128,.28); border-left: 4px solid #2a9aa6; border-radius: .5rem; padding: .75rem 1rem;}
+[data-testid="stMetricLabel"] p {font-size: .85rem; opacity: .8;}
 [data-testid="stMetricValue"] {font-size: 1.6rem; font-weight: 600;}
-.facts {font-size: .92rem; color: #4a5d65; margin: .1rem 0 1rem;}
-.facts b {color: #1f3038; font-weight: 600;}
-.lede {color: #4a5d65; font-size: 1rem; max-width: 62rem; margin-top: -.4rem;}
-.foot {color: #6a7b82; font-size: .82rem; border-top: 1px solid #d3dce0; padding-top: .8rem; margin-top: 2rem;}
+.facts {font-size: .92rem; margin: .1rem 0 1rem; opacity: .85;}
+.facts b {font-weight: 600;}
+.lede {font-size: 1rem; max-width: 62rem; margin-top: -.4rem; opacity: .8;}
+.foot {font-size: .82rem; border-top: 1px solid rgba(128,128,128,.35); padding-top: .8rem; margin-top: 2rem; opacity: .7;}
 [data-testid="stButtonGroup"] button {min-height: 44px; padding-left: 1rem; padding-right: 1rem;}
-img {border-radius: .4rem;}
+[data-testid="stImage"] img, [data-testid="stImageContainer"] img {border-radius: .4rem;}
 @media (max-width: 640px) {
   .block-container {padding-left: 1rem; padding-right: 1rem; padding-top: 1.2rem;}
   h1 {font-size: 1.45rem !important;}
@@ -88,7 +94,7 @@ st.markdown('<p class="lede">Sizes a rooftop rainwater tank for a building in Ch
             'every real year of rainfall from 1995 to 2025, so you see how the tank does in bad years as well as on average.</p>', unsafe_allow_html=True)
 
 # ---------------- inputs (on the page, so they are easy to reach on a phone) ----------------
-with st.container(border=True):
+with st.container(border=True, key="inputs"):
     st.subheader("Your building")
     PRE = {"Residential house": (150, 5, 45, 10.0), "Office or department block": (500, 50, 20, 50.0), "Hostel block": (1000, 100, 45, 100.0), "Custom": (200, 6, 45, 10.0)}
     r1 = st.columns(3)
@@ -138,7 +144,7 @@ if view == "Year by year":
         fig, ax = plt.subplots(figsize=(6.5, 3))
         cols = [RED if v == rel_y.min() else GREEN if v == rel_y.max() else BLUE for v in rel_y]
         ax.bar(YRS, rel_y * 100, color=cols, width=.75)
-        ax.axhline(rel_y.mean() * 100, color="k", ls="--", lw=1, label="30-year average"); ax.axhline(target, color=ORANGE, ls=":", lw=1.2, label=f"Target {target} %")
+        ax.axhline(rel_y.mean() * 100, color=INK, ls="--", lw=1, label="30-year average"); ax.axhline(target, color=ORANGE, ls=":", lw=1.2, label=f"Target {target} %")
         ax.set_ylim(0, 110); ax.set_ylabel("Reliability in the year (%)"); ax.legend(frameon=False, fontsize=8, loc="upper left", ncol=2)
         ax.set_title("How the tank performed in each real year (red = worst, green = best)", fontsize=9)
         show(fig)
