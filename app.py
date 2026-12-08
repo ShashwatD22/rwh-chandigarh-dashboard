@@ -35,9 +35,11 @@ st.markdown("""<style>
 .foot {font-size: .82rem; border-top: 1px solid rgba(128,128,128,.35); padding-top: .8rem; margin-top: 2rem; opacity: .7;}
 [data-testid="stButtonGroup"] button {min-height: 44px; padding-left: 1rem; padding-right: 1rem;}
 [data-testid="stImage"] img, [data-testid="stImageContainer"] img {border-radius: .4rem;}
+.block-container [data-testid="stElementContainer"]:first-of-type img {border-radius: .3rem; background: #fff; padding: 4px;}
 @media (max-width: 640px) {
   .block-container {padding-left: 1rem; padding-right: 1rem; padding-top: 1.2rem;}
   h1 {font-size: 1.45rem !important;}
+  .block-container img[src*='pec_logo'], .block-container [data-testid='stImage'] img {max-width: 110px;}
   [data-testid="stMetricValue"] {font-size: 1.3rem;}
   [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) {flex-direction: row !important; flex-wrap: wrap !important; gap: .5rem !important;}
   [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"]) > [data-testid="stColumn"] {min-width: calc(50% - .25rem) !important; flex: 1 1 calc(50% - .25rem) !important; width: calc(50% - .25rem) !important;}
@@ -98,6 +100,8 @@ df, res = load()
 YRS = np.arange(1996, 2026)
 
 # ---------------- header ----------------
+if os.path.exists("pec_logo.png"):
+    st.image("pec_logo.png", width=130)
 st.title("Rooftop rainwater tank designer")
 st.markdown('<p class="lede">Sizes a rooftop rainwater tank for a building in Chandigarh by running a daily water balance through '
             'every real year of rainfall from 1995 to 2025, so you see how the tank does in bad years as well as on average.</p>', unsafe_allow_html=True)
