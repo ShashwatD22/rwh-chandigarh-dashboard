@@ -1,0 +1,2049 @@
+{
+ "years": [
+  {
+   "system": "Residential house",
+   "tank_m3": 10,
+   "long_term": 67.05815331761636,
+   "best": 83.48033969558598,
+   "best_year": 2015,
+   "worst": 55.150700395738205,
+   "worst_year": 2009,
+   "bad_year_P10": 57.761106765792526,
+   "years_below_60": 7,
+   "tank_80_average": 20.58,
+   "tank_80_in_9_of_10_years": 31.35,
+   "tank_80_every_year": 36.54
+  },
+  {
+   "system": "Office / department block",
+   "tank_m3": 50,
+   "long_term": 62.325512106395195,
+   "best": 78.03570993150684,
+   "best_year": 1997,
+   "worst": 51.06622164383563,
+   "worst_year": 2009,
+   "bad_year_P10": 52.971790543004715,
+   "years_below_60": 11,
+   "tank_80_average": 119.71,
+   "tank_80_in_9_of_10_years": 162.6,
+   "tank_80_every_year": null
+  },
+  {
+   "system": "Hostel block",
+   "tank_m3": 100,
+   "long_term": 39.0887337452016,
+   "best": 50.14895238964993,
+   "best_year": 1998,
+   "worst": 25.048756830601093,
+   "worst_year": 2016,
+   "bad_year_P10": 33.685248434397124,
+   "years_below_60": 30,
+   "tank_80_average": null,
+   "tank_80_in_9_of_10_years": null,
+   "tank_80_every_year": null
+  }
+ ],
+ "worst_best": [
+  {
+   "y": 2009,
+   "total": 1041.5,
+   "monsoon": 882.2,
+   "non_monsoon": 159.3,
+   "wet_days": 64,
+   "cdd": 51,
+   "start_level_pct": 0.0,
+   "reliability_pct": 55.2
+  },
+  {
+   "y": 2015,
+   "total": 824.4,
+   "monsoon": 566.6,
+   "non_monsoon": 257.8,
+   "wet_days": 70,
+   "cdd": 66,
+   "start_level_pct": 61.8,
+   "reliability_pct": 83.5
+  }
+ ],
+ "corr_with_total": 0.27892821304785964,
+ "periods": [
+  {
+   "system": "Residential house",
+   "rain_1996_2010": 1222.4865866666667,
+   "rain_2011_2025": 1023.0945666666667,
+   "rel_1996_2010": 66.49995032192474,
+   "rel_2011_2025": 67.616356313308,
+   "tank80_1996_2010": 22.21,
+   "tank80_2011_2025": 19.06
+  },
+  {
+   "system": "Office / department block",
+   "rain_1996_2010": 1222.4865866666667,
+   "rain_2011_2025": 1023.0945666666667,
+   "rel_1996_2010": 61.906720023928926,
+   "rel_2011_2025": 62.74430418886144,
+   "tank80_1996_2010": 119.71,
+   "tank80_2011_2025": 119.71
+  },
+  {
+   "system": "Hostel block",
+   "rain_1996_2010": 1222.4865866666667,
+   "rain_2011_2025": 1023.0945666666667,
+   "rel_1996_2010": 40.653934738899835,
+   "rel_2011_2025": 37.52353275150336,
+   "tank80_1996_2010": null,
+   "tank80_2011_2025": null
+  }
+ ],
+ "clusters": [
+  {
+   "cluster": "Dry",
+   "total": 841.5,
+   "monsoon": 617.7,
+   "wet_days": 68.5,
+   "cdd": 70.2,
+   "res_reliability": 66.6,
+   "years": 12
+  },
+  {
+   "cluster": "Normal",
+   "total": 1104.6,
+   "monsoon": 905.7,
+   "wet_days": 75.5,
+   "cdd": 60.5,
+   "res_reliability": 62.6,
+   "years": 6
+  },
+  {
+   "cluster": "Wet",
+   "total": 1406.7,
+   "monsoon": 1139.6,
+   "wet_days": 101.3,
+   "cdd": 67.8,
+   "res_reliability": 69.7,
+   "years": 13
+  }
+ ],
+ "ml": [
+  {
+   "index": 0,
+   "model": "Linear regression (baseline)",
+   "R2": 0.732,
+   "MAE_pct_points": 14.051
+  },
+  {
+   "index": 1,
+   "model": "Random Forest",
+   "R2": 0.987,
+   "MAE_pct_points": 2.376
+  }
+ ],
+ "importance": [
+  {
+   "index": "tank_m3",
+   "0": 9.171828482934519e-05
+  },
+  {
+   "index": "roof_m2",
+   "0": 0.0002501840929561183
+  },
+  {
+   "index": "demand_Lpd",
+   "0": 0.0004828755145920294
+  },
+  {
+   "index": "wet_days",
+   "0": 0.001579421483412924
+  },
+  {
+   "index": "annual_rain",
+   "0": 0.0031522950352218526
+  },
+  {
+   "index": "dry_spell",
+   "0": 0.0032183660967541215
+  },
+  {
+   "index": "non_monsoon_rain",
+   "0": 0.00656361394859466
+  },
+  {
+   "index": "start_level",
+   "0": 0.026461643791211808
+  },
+  {
+   "index": "rho_supply_demand",
+   "0": 0.6198660117164616
+  },
+  {
+   "index": "storage_days",
+   "0": 1.0014963107973212
+  }
+ ],
+ "cost": [
+  {
+   "index": 0,
+   "tank_m3": 1.0,
+   "reliability_pct": 36.521382748231865,
+   "water_saved_kL_per_yr": 29.993185581985422,
+   "capital_cost_Rs": 23000.0,
+   "payback_yrs_Municipal_tariff": 51.12272349804309,
+   "payback_yrs_High_slab": 25.561361749021543,
+   "payback_yrs_Tanker_water": 7.6684085247064635
+  },
+  {
+   "index": 1,
+   "tank_m3": 1.04,
+   "reliability_pct": 37.139085792565986,
+   "water_saved_kL_per_yr": 30.500474207144816,
+   "capital_cost_Rs": 23320.0,
+   "payback_yrs_Municipal_tariff": 50.97188509621539,
+   "payback_yrs_High_slab": 25.485942548107694,
+   "payback_yrs_Tanker_water": 7.645782764432308
+  },
+  {
+   "index": 2,
+   "tank_m3": 1.08,
+   "reliability_pct": 37.732653218229906,
+   "water_saved_kL_per_yr": 30.98794145547131,
+   "capital_cost_Rs": 23640.0,
+   "payback_yrs_Municipal_tariff": 50.85849288390653,
+   "payback_yrs_High_slab": 25.429246441953264,
+   "payback_yrs_Tanker_water": 7.628773932585981
+  },
+  {
+   "index": 3,
+   "tank_m3": 1.12,
+   "reliability_pct": 38.30642223098869,
+   "water_saved_kL_per_yr": 31.45914925719946,
+   "capital_cost_Rs": 23960.0,
+   "payback_yrs_Municipal_tariff": 50.77484201095431,
+   "payback_yrs_High_slab": 25.387421005477155,
+   "payback_yrs_Tanker_water": 7.616226301643147
+  },
+  {
+   "index": 4,
+   "tank_m3": 1.17,
+   "reliability_pct": 38.96320766190085,
+   "water_saved_kL_per_yr": 31.99853429233608,
+   "capital_cost_Rs": 24360.0,
+   "payback_yrs_Municipal_tariff": 50.752324627224,
+   "payback_yrs_High_slab": 25.376162313612,
+   "payback_yrs_Tanker_water": 7.612848694083599
+  },
+  {
+   "index": 5,
+   "tank_m3": 1.21,
+   "reliability_pct": 39.46970620665773,
+   "water_saved_kL_per_yr": 32.414496222217664,
+   "capital_cost_Rs": 24680.0,
+   "payback_yrs_Municipal_tariff": 50.75918262168094,
+   "payback_yrs_High_slab": 25.37959131084047,
+   "payback_yrs_Tanker_water": 7.6138773932521415
+  },
+  {
+   "index": 6,
+   "tank_m3": 1.26,
+   "reliability_pct": 40.07954440232554,
+   "water_saved_kL_per_yr": 32.91532584040985,
+   "capital_cost_Rs": 25080.0,
+   "payback_yrs_Municipal_tariff": 50.79700587217948,
+   "payback_yrs_High_slab": 25.39850293608974,
+   "payback_yrs_Tanker_water": 7.619550880826921
+  },
+  {
+   "index": 7,
+   "tank_m3": 1.31,
+   "reliability_pct": 40.66440080288222,
+   "water_saved_kL_per_yr": 33.39563915936703,
+   "capital_cost_Rs": 25480.0,
+   "payback_yrs_Municipal_tariff": 50.86492456576365,
+   "payback_yrs_High_slab": 25.432462282881826,
+   "payback_yrs_Tanker_water": 7.629738684864548
+  },
+  {
+   "index": 8,
+   "tank_m3": 1.36,
+   "reliability_pct": 41.21690476440353,
+   "water_saved_kL_per_yr": 33.8493830377664,
+   "capital_cost_Rs": 25880.0,
+   "payback_yrs_Municipal_tariff": 50.97089454801425,
+   "payback_yrs_High_slab": 25.485447274007125,
+   "payback_yrs_Tanker_water": 7.645634182202136
+  },
+  {
+   "index": 9,
+   "tank_m3": 1.41,
+   "reliability_pct": 41.73717433467241,
+   "water_saved_kL_per_yr": 34.27665442234972,
+   "capital_cost_Rs": 26280.0,
+   "payback_yrs_Municipal_tariff": 51.11350654040574,
+   "payback_yrs_High_slab": 25.55675327020287,
+   "payback_yrs_Tanker_water": 7.667025981060862
+  },
+  {
+   "index": 10,
+   "tank_m3": 1.47,
+   "reliability_pct": 42.34147196405252,
+   "water_saved_kL_per_yr": 34.77293385047813,
+   "capital_cost_Rs": 26760.0,
+   "payback_yrs_Municipal_tariff": 51.30427037508858,
+   "payback_yrs_High_slab": 25.65213518754429,
+   "payback_yrs_Tanker_water": 7.695640556263286
+  },
+  {
+   "index": 11,
+   "tank_m3": 1.52,
+   "reliability_pct": 42.83422372612443,
+   "water_saved_kL_per_yr": 35.177606235079686,
+   "capital_cost_Rs": 27160.0,
+   "payback_yrs_Municipal_tariff": 51.4721398200495,
+   "payback_yrs_High_slab": 25.73606991002475,
+   "payback_yrs_Tanker_water": 7.720820973007425
+  },
+  {
+   "index": 12,
+   "tank_m3": 1.58,
+   "reliability_pct": 43.405057214523154,
+   "water_saved_kL_per_yr": 35.646403237427144,
+   "capital_cost_Rs": 27640.0,
+   "payback_yrs_Municipal_tariff": 51.692919882922396,
+   "payback_yrs_High_slab": 25.846459941461198,
+   "payback_yrs_Tanker_water": 7.753937982438359
+  },
+  {
+   "index": 13,
+   "tank_m3": 1.64,
+   "reliability_pct": 43.92986515822874,
+   "water_saved_kL_per_yr": 36.077401761195354,
+   "capital_cost_Rs": 28120.0,
+   "payback_yrs_Municipal_tariff": 51.96235247414761,
+   "payback_yrs_High_slab": 25.981176237073804,
+   "payback_yrs_Tanker_water": 7.794352871122141
+  },
+  {
+   "index": 14,
+   "tank_m3": 1.71,
+   "reliability_pct": 44.51616429326047,
+   "water_saved_kL_per_yr": 36.558899925840166,
+   "capital_cost_Rs": 28680.0,
+   "payback_yrs_Municipal_tariff": 52.29916665650491,
+   "payback_yrs_High_slab": 26.149583328252454,
+   "payback_yrs_Tanker_water": 7.8448749984757375
+  },
+  {
+   "index": 15,
+   "tank_m3": 1.78,
+   "reliability_pct": 45.084548596651445,
+   "water_saved_kL_per_yr": 37.025685535,
+   "capital_cost_Rs": 29240.0,
+   "payback_yrs_Municipal_tariff": 52.64813615647031,
+   "payback_yrs_High_slab": 26.324068078235154,
+   "payback_yrs_Tanker_water": 7.8972204234705465
+  },
+  {
+   "index": 16,
+   "tank_m3": 1.85,
+   "reliability_pct": 45.62516948168664,
+   "water_saved_kL_per_yr": 37.46967043683515,
+   "capital_cost_Rs": 29800.0,
+   "payback_yrs_Municipal_tariff": 53.02066027016994,
+   "payback_yrs_High_slab": 26.51033013508497,
+   "payback_yrs_Tanker_water": 7.95309904052549
+  },
+  {
+   "index": 17,
+   "tank_m3": 1.92,
+   "reliability_pct": 46.14758308947774,
+   "water_saved_kL_per_yr": 37.8987026122336,
+   "capital_cost_Rs": 30360.0,
+   "payback_yrs_Municipal_tariff": 53.405522102138086,
+   "payback_yrs_High_slab": 26.702761051069043,
+   "payback_yrs_Tanker_water": 8.010828315320714
+  },
+  {
+   "index": 18,
+   "tank_m3": 1.99,
+   "reliability_pct": 46.65285760334134,
+   "water_saved_kL_per_yr": 38.31365930674408,
+   "capital_cost_Rs": 30920.0,
+   "payback_yrs_Municipal_tariff": 53.80152589524362,
+   "payback_yrs_High_slab": 26.90076294762181,
+   "payback_yrs_Tanker_water": 8.070228884286543
+  },
+  {
+   "index": 19,
+   "tank_m3": 2.07,
+   "reliability_pct": 47.2015838377623,
+   "water_saved_kL_per_yr": 38.764300726762286,
+   "capital_cost_Rs": 31560.0,
+   "payback_yrs_Municipal_tariff": 54.27674330643685,
+   "payback_yrs_High_slab": 27.138371653218424,
+   "payback_yrs_Tanker_water": 8.141511495965528
+  },
+  {
+   "index": 20,
+   "tank_m3": 2.15,
+   "reliability_pct": 47.724713398618775,
+   "water_saved_kL_per_yr": 39.193920878615664,
+   "capital_cost_Rs": 32200.0,
+   "payback_yrs_Municipal_tariff": 54.77039853488849,
+   "payback_yrs_High_slab": 27.385199267444246,
+   "payback_yrs_Tanker_water": 8.215559780233272
+  },
+  {
+   "index": 21,
+   "tank_m3": 2.23,
+   "reliability_pct": 48.2286855581561,
+   "water_saved_kL_per_yr": 39.6078080146357,
+   "capital_cost_Rs": 32840.0,
+   "payback_yrs_Municipal_tariff": 55.27529654063008,
+   "payback_yrs_High_slab": 27.63764827031504,
+   "payback_yrs_Tanker_water": 8.291294481094512
+  },
+  {
+   "index": 22,
+   "tank_m3": 2.32,
+   "reliability_pct": 48.75554233495244,
+   "water_saved_kL_per_yr": 40.04048914257969,
+   "capital_cost_Rs": 33560.0,
+   "payback_yrs_Municipal_tariff": 55.876773267340475,
+   "payback_yrs_High_slab": 27.938386633670238,
+   "payback_yrs_Tanker_water": 8.381515990101072
+  },
+  {
+   "index": 23,
+   "tank_m3": 2.41,
+   "reliability_pct": 49.25625571226501,
+   "water_saved_kL_per_yr": 40.45170000369764,
+   "capital_cost_Rs": 34280.0,
+   "payback_yrs_Municipal_tariff": 56.495359481169736,
+   "payback_yrs_High_slab": 28.247679740584868,
+   "payback_yrs_Tanker_water": 8.47430392217546
+  },
+  {
+   "index": 24,
+   "tank_m3": 2.51,
+   "reliability_pct": 49.77411158877772,
+   "water_saved_kL_per_yr": 40.876989142283705,
+   "capital_cost_Rs": 35080.0,
+   "payback_yrs_Municipal_tariff": 57.21230246499536,
+   "payback_yrs_High_slab": 28.60615123249768,
+   "payback_yrs_Tanker_water": 8.581845369749304
+  },
+  {
+   "index": 25,
+   "tank_m3": 2.6,
+   "reliability_pct": 50.227442746729224,
+   "water_saved_kL_per_yr": 41.24928735575138,
+   "capital_cost_Rs": 35800.0,
+   "payback_yrs_Municipal_tariff": 57.85958545375679,
+   "payback_yrs_High_slab": 28.929792726878397,
+   "payback_yrs_Tanker_water": 8.67893781806352
+  },
+  {
+   "index": 26,
+   "tank_m3": 2.71,
+   "reliability_pct": 50.76483190884215,
+   "water_saved_kL_per_yr": 41.69061820513661,
+   "capital_cost_Rs": 36680.0,
+   "payback_yrs_Municipal_tariff": 58.654283352220695,
+   "payback_yrs_High_slab": 29.327141676110347,
+   "payback_yrs_Tanker_water": 8.798142502833105
+  },
+  {
+   "index": 27,
+   "tank_m3": 2.81,
+   "reliability_pct": 51.231159627128896,
+   "water_saved_kL_per_yr": 42.07358984377961,
+   "capital_cost_Rs": 37480.0,
+   "payback_yrs_Municipal_tariff": 59.38800743992334,
+   "payback_yrs_High_slab": 29.69400371996167,
+   "payback_yrs_Tanker_water": 8.9082011159885
+  },
+  {
+   "index": 28,
+   "tank_m3": 2.92,
+   "reliability_pct": 51.71869186759378,
+   "water_saved_kL_per_yr": 42.47397569626139,
+   "capital_cost_Rs": 38360.0,
+   "payback_yrs_Municipal_tariff": 60.20941744708002,
+   "payback_yrs_High_slab": 30.10470872354001,
+   "payback_yrs_Tanker_water": 9.031412617062005
+  },
+  {
+   "index": 29,
+   "tank_m3": 3.03,
+   "reliability_pct": 52.18962585640975,
+   "water_saved_kL_per_yr": 42.86073023457651,
+   "capital_cost_Rs": 39240.0,
+   "payback_yrs_Municipal_tariff": 61.03489104554795,
+   "payback_yrs_High_slab": 30.517445522773976,
+   "payback_yrs_Tanker_water": 9.155233656832193
+  },
+  {
+   "index": 30,
+   "tank_m3": 3.15,
+   "reliability_pct": 52.69227182995234,
+   "water_saved_kL_per_yr": 43.273528240348355,
+   "capital_cost_Rs": 40200.0,
+   "payback_yrs_Municipal_tariff": 61.93162676994664,
+   "payback_yrs_High_slab": 30.96581338497332,
+   "payback_yrs_Tanker_water": 9.289744015491996
+  },
+  {
+   "index": 31,
+   "tank_m3": 3.28,
+   "reliability_pct": 53.21732508930587,
+   "water_saved_kL_per_yr": 43.70472822959245,
+   "capital_cost_Rs": 41240.0,
+   "payback_yrs_Municipal_tariff": 62.90699987631455,
+   "payback_yrs_High_slab": 31.453499938157275,
+   "payback_yrs_Tanker_water": 9.436049981447184
+  },
+  {
+   "index": 32,
+   "tank_m3": 3.4,
+   "reliability_pct": 53.68161107324788,
+   "water_saved_kL_per_yr": 44.08602309390482,
+   "capital_cost_Rs": 42200.0,
+   "payback_yrs_Municipal_tariff": 63.814631846942326,
+   "payback_yrs_High_slab": 31.907315923471163,
+   "payback_yrs_Tanker_water": 9.572194777041348
+  },
+  {
+   "index": 33,
+   "tank_m3": 3.54,
+   "reliability_pct": 54.219532555073144,
+   "water_saved_kL_per_yr": 44.52779111085382,
+   "capital_cost_Rs": 43320.0,
+   "payback_yrs_Municipal_tariff": 64.85837109705716,
+   "payback_yrs_High_slab": 32.42918554852858,
+   "payback_yrs_Tanker_water": 9.728755664558573
+  },
+  {
+   "index": 34,
+   "tank_m3": 3.67,
+   "reliability_pct": 54.69851782272737,
+   "water_saved_kL_per_yr": 44.92115776191485,
+   "capital_cost_Rs": 44360.0,
+   "payback_yrs_Municipal_tariff": 65.83386272026644,
+   "payback_yrs_High_slab": 32.91693136013322,
+   "payback_yrs_Tanker_water": 9.875079408039966
+  },
+  {
+   "index": 35,
+   "tank_m3": 3.82,
+   "reliability_pct": 55.21016912778457,
+   "water_saved_kL_per_yr": 45.34135139619308,
+   "capital_cost_Rs": 45560.0,
+   "payback_yrs_Municipal_tariff": 66.9881518703113,
+   "payback_yrs_High_slab": 33.49407593515565,
+   "payback_yrs_Tanker_water": 10.048222780546693
+  },
+  {
+   "index": 36,
+   "tank_m3": 3.97,
+   "reliability_pct": 55.69133370136377,
+   "water_saved_kL_per_yr": 45.736507802244994,
+   "capital_cost_Rs": 46760.0,
+   "payback_yrs_Municipal_tariff": 68.15853424603436,
+   "payback_yrs_High_slab": 34.07926712301718,
+   "payback_yrs_Tanker_water": 10.223780136905154
+  },
+  {
+   "index": 37,
+   "tank_m3": 4.12,
+   "reliability_pct": 56.13957731077953,
+   "water_saved_kL_per_yr": 46.10462786647769,
+   "capital_cost_Rs": 47960.0,
+   "payback_yrs_Municipal_tariff": 69.34950961090153,
+   "payback_yrs_High_slab": 34.67475480545077,
+   "payback_yrs_Tanker_water": 10.40242644163523
+  },
+  {
+   "index": 38,
+   "tank_m3": 4.28,
+   "reliability_pct": 56.58539660629122,
+   "water_saved_kL_per_yr": 46.47075696291666,
+   "capital_cost_Rs": 49240.0,
+   "payback_yrs_Municipal_tariff": 70.63940596634163,
+   "payback_yrs_High_slab": 35.319702983170814,
+   "payback_yrs_Tanker_water": 10.595910894951244
+  },
+  {
+   "index": 39,
+   "tank_m3": 4.45,
+   "reliability_pct": 57.02634445617741,
+   "water_saved_kL_per_yr": 46.8328853846357,
+   "capital_cost_Rs": 50600.0,
+   "payback_yrs_Municipal_tariff": 72.02915869112798,
+   "payback_yrs_High_slab": 36.01457934556399,
+   "payback_yrs_Tanker_water": 10.804373803669197
+  },
+  {
+   "index": 40,
+   "tank_m3": 4.62,
+   "reliability_pct": 57.44448647265682,
+   "water_saved_kL_per_yr": 47.17628451566941,
+   "capital_cost_Rs": 51960.0,
+   "payback_yrs_Municipal_tariff": 73.42672352354172,
+   "payback_yrs_High_slab": 36.71336176177086,
+   "payback_yrs_Tanker_water": 11.014008528531257
+  },
+  {
+   "index": 41,
+   "tank_m3": 4.8,
+   "reliability_pct": 57.87268991925543,
+   "water_saved_kL_per_yr": 47.527946596188514,
+   "capital_cost_Rs": 53400.0,
+   "payback_yrs_Municipal_tariff": 74.90329911045416,
+   "payback_yrs_High_slab": 37.45164955522708,
+   "payback_yrs_Tanker_water": 11.235494866568125
+  },
+  {
+   "index": 42,
+   "tank_m3": 4.99,
+   "reliability_pct": 58.3196595028071,
+   "water_saved_kL_per_yr": 47.89502036668033,
+   "capital_cost_Rs": 54920.0,
+   "payback_yrs_Municipal_tariff": 76.44496871078594,
+   "payback_yrs_High_slab": 38.22248435539297,
+   "payback_yrs_Tanker_water": 11.466745306617891
+  },
+  {
+   "index": 43,
+   "tank_m3": 5.19,
+   "reliability_pct": 58.79015380128253,
+   "water_saved_kL_per_yr": 48.281413809303274,
+   "capital_cost_Rs": 56520.0,
+   "payback_yrs_Municipal_tariff": 78.04245366306878,
+   "payback_yrs_High_slab": 39.02122683153439,
+   "payback_yrs_Tanker_water": 11.706368049460316
+  },
+  {
+   "index": 44,
+   "tank_m3": 5.39,
+   "reliability_pct": 59.255412861638554,
+   "water_saved_kL_per_yr": 48.663507812620665,
+   "capital_cost_Rs": 58120.0,
+   "payback_yrs_Municipal_tariff": 79.62160643219782,
+   "payback_yrs_High_slab": 39.81080321609891,
+   "payback_yrs_Tanker_water": 11.943240964829673
+  },
+  {
+   "index": 45,
+   "tank_m3": 5.6,
+   "reliability_pct": 59.73240797937027,
+   "water_saved_kL_per_yr": 49.05524005305784,
+   "capital_cost_Rs": 59800.0,
+   "payback_yrs_Municipal_tariff": 81.26892585490792,
+   "payback_yrs_High_slab": 40.63446292745396,
+   "payback_yrs_Tanker_water": 12.19033887823619
+  },
+  {
+   "index": 46,
+   "tank_m3": 5.82,
+   "reliability_pct": 60.22725536646122,
+   "water_saved_kL_per_yr": 49.46163346970628,
+   "capital_cost_Rs": 61560.0,
+   "payback_yrs_Municipal_tariff": 82.97340205138136,
+   "payback_yrs_High_slab": 41.48670102569068,
+   "payback_yrs_Tanker_water": 12.446010307707205
+  },
+  {
+   "index": 47,
+   "tank_m3": 6.04,
+   "reliability_pct": 60.70090100247578,
+   "water_saved_kL_per_yr": 49.85061494828323,
+   "capital_cost_Rs": 63320.0,
+   "payback_yrs_Municipal_tariff": 84.67966418694517,
+   "payback_yrs_High_slab": 42.33983209347259,
+   "payback_yrs_Tanker_water": 12.701949628041778
+  },
+  {
+   "index": 48,
+   "tank_m3": 6.28,
+   "reliability_pct": 61.17778616755246,
+   "water_saved_kL_per_yr": 50.24225689010247,
+   "capital_cost_Rs": 65240.0,
+   "payback_yrs_Municipal_tariff": 86.56723647679401,
+   "payback_yrs_High_slab": 43.283618238397004,
+   "payback_yrs_Tanker_water": 12.985085471519099
+  },
+  {
+   "index": 49,
+   "tank_m3": 6.53,
+   "reliability_pct": 61.652608862461975,
+   "water_saved_kL_per_yr": 50.6322050282969,
+   "capital_cost_Rs": 67240.0,
+   "payback_yrs_Municipal_tariff": 88.53390177578542,
+   "payback_yrs_High_slab": 44.26695088789271,
+   "payback_yrs_Tanker_water": 13.280085266367813
+  },
+  {
+   "index": 50,
+   "tank_m3": 6.78,
+   "reliability_pct": 62.11137011333183,
+   "water_saved_kL_per_yr": 51.00896270557377,
+   "capital_cost_Rs": 69240.0,
+   "payback_yrs_Municipal_tariff": 90.49390058456547,
+   "payback_yrs_High_slab": 45.24695029228273,
+   "payback_yrs_Tanker_water": 13.574085087684818
+  },
+  {
+   "index": 51,
+   "tank_m3": 7.04,
+   "reliability_pct": 62.56640259021107,
+   "water_saved_kL_per_yr": 51.38265812721084,
+   "capital_cost_Rs": 71320.0,
+   "payback_yrs_Municipal_tariff": 92.53446279278273,
+   "payback_yrs_High_slab": 46.26723139639137,
+   "payback_yrs_Tanker_water": 13.880169418917411
+  },
+  {
+   "index": 52,
+   "tank_m3": 7.32,
+   "reliability_pct": 63.03875676703179,
+   "water_saved_kL_per_yr": 51.770578994924854,
+   "capital_cost_Rs": 73560.0,
+   "payback_yrs_Municipal_tariff": 94.72561627098563,
+   "payback_yrs_High_slab": 47.36280813549281,
+   "payback_yrs_Tanker_water": 14.208842440647842
+  },
+  {
+   "index": 53,
+   "tank_m3": 7.61,
+   "reliability_pct": 63.519047276506605,
+   "water_saved_kL_per_yr": 52.165017575831044,
+   "capital_cost_Rs": 75880.0,
+   "payback_yrs_Municipal_tariff": 96.97431155492286,
+   "payback_yrs_High_slab": 48.48715577746143,
+   "payback_yrs_Tanker_water": 14.54614673323843
+  },
+  {
+   "index": 54,
+   "tank_m3": 7.9,
+   "reliability_pct": 63.98922143184647,
+   "water_saved_kL_per_yr": 52.551148100903916,
+   "capital_cost_Rs": 78200.0,
+   "payback_yrs_Municipal_tariff": 99.20493693730852,
+   "payback_yrs_High_slab": 49.60246846865426,
+   "payback_yrs_Tanker_water": 14.880740540596276
+  },
+  {
+   "index": 55,
+   "tank_m3": 8.21,
+   "reliability_pct": 64.47073323270759,
+   "water_saved_kL_per_yr": 52.94658966736111,
+   "capital_cost_Rs": 80680.0,
+   "payback_yrs_Municipal_tariff": 101.58664987600405,
+   "payback_yrs_High_slab": 50.79332493800202,
+   "payback_yrs_Tanker_water": 15.237997481400607
+  },
+  {
+   "index": 56,
+   "tank_m3": 8.53,
+   "reliability_pct": 64.95101757423903,
+   "water_saved_kL_per_yr": 53.341023182843806,
+   "capital_cost_Rs": 83240.0,
+   "payback_yrs_Municipal_tariff": 104.03499974702731,
+   "payback_yrs_High_slab": 52.01749987351366,
+   "payback_yrs_Tanker_water": 15.605249962054096
+  },
+  {
+   "index": 57,
+   "tank_m3": 8.86,
+   "reliability_pct": 65.44300785370106,
+   "water_saved_kL_per_yr": 53.745070199851995,
+   "capital_cost_Rs": 85880.0,
+   "payback_yrs_Municipal_tariff": 106.52759987183158,
+   "payback_yrs_High_slab": 53.26379993591579,
+   "payback_yrs_Tanker_water": 15.979139980774738
+  },
+  {
+   "index": 58,
+   "tank_m3": 9.21,
+   "reliability_pct": 65.94307603134799,
+   "water_saved_kL_per_yr": 54.15575119074453,
+   "capital_cost_Rs": 88680.0,
+   "payback_yrs_Municipal_tariff": 109.16661425629691,
+   "payback_yrs_High_slab": 54.583307128148455,
+   "payback_yrs_Tanker_water": 16.374992138444536
+  },
+  {
+   "index": 59,
+   "tank_m3": 9.57,
+   "reliability_pct": 66.45417217127861,
+   "water_saved_kL_per_yr": 54.575488895662566,
+   "capital_cost_Rs": 91560.0,
+   "payback_yrs_Municipal_tariff": 111.84508143700974,
+   "payback_yrs_High_slab": 55.92254071850487,
+   "payback_yrs_Tanker_water": 16.77676221555146
+  },
+  {
+   "index": 60,
+   "tank_m3": 9.94,
+   "reliability_pct": 66.97540593965228,
+   "water_saved_kL_per_yr": 55.003552127939436,
+   "capital_cost_Rs": 94520.0,
+   "payback_yrs_Municipal_tariff": 114.5622980617015,
+   "payback_yrs_High_slab": 57.28114903085075,
+   "payback_yrs_Tanker_water": 17.184344709255225
+  },
+  {
+   "index": 61,
+   "tank_m3": 10.0,
+   "reliability_pct": 67.05815331761636,
+   "water_saved_kL_per_yr": 55.07150841209243,
+   "capital_cost_Rs": 95000.0,
+   "payback_yrs_Municipal_tariff": 115.00199496883002,
+   "payback_yrs_High_slab": 57.50099748441501,
+   "payback_yrs_Tanker_water": 17.250299245324502
+  },
+  {
+   "index": 62,
+   "tank_m3": 10.33,
+   "reliability_pct": 67.51295499129454,
+   "water_saved_kL_per_yr": 55.445014286600646,
+   "capital_cost_Rs": 97640.0,
+   "payback_yrs_Municipal_tariff": 117.40159899113668,
+   "payback_yrs_High_slab": 58.70079949556834,
+   "payback_yrs_Tanker_water": 17.610239848670503
+  },
+  {
+   "index": 63,
+   "tank_m3": 10.73,
+   "reliability_pct": 68.04048250953304,
+   "water_saved_kL_per_yr": 55.878246260954,
+   "capital_cost_Rs": 100840.0,
+   "payback_yrs_Municipal_tariff": 120.30919215451934,
+   "payback_yrs_High_slab": 60.15459607725967,
+   "payback_yrs_Tanker_water": 18.0463788231779
+  },
+  {
+   "index": 64,
+   "tank_m3": 11.15,
+   "reliability_pct": 68.5856197869407,
+   "water_saved_kL_per_yr": 56.32594025002505,
+   "capital_cost_Rs": 104200.0,
+   "payback_yrs_Municipal_tariff": 123.32979504347604,
+   "payback_yrs_High_slab": 61.66489752173802,
+   "payback_yrs_Tanker_water": 18.499469256521405
+  },
+  {
+   "index": 65,
+   "tank_m3": 11.59,
+   "reliability_pct": 69.15671598232014,
+   "water_saved_kL_per_yr": 56.79495300048042,
+   "capital_cost_Rs": 107720.0,
+   "payback_yrs_Municipal_tariff": 126.44316006868758,
+   "payback_yrs_High_slab": 63.22158003434379,
+   "payback_yrs_Tanker_water": 18.966474010303138
+  },
+  {
+   "index": 66,
+   "tank_m3": 12.04,
+   "reliability_pct": 69.74079163668549,
+   "water_saved_kL_per_yr": 57.27462513162795,
+   "capital_cost_Rs": 111320.0,
+   "payback_yrs_Municipal_tariff": 129.57454223886586,
+   "payback_yrs_High_slab": 64.78727111943293,
+   "payback_yrs_Tanker_water": 19.436181335829875
+  },
+  {
+   "index": 67,
+   "tank_m3": 12.51,
+   "reliability_pct": 70.35082620902266,
+   "water_saved_kL_per_yr": 57.77561602415985,
+   "capital_cost_Rs": 115080.0,
+   "payback_yrs_Municipal_tariff": 132.7895837024364,
+   "payback_yrs_High_slab": 66.3947918512182,
+   "payback_yrs_Tanker_water": 19.918437555365458
+  },
+  {
+   "index": 68,
+   "tank_m3": 13.0,
+   "reliability_pct": 70.98681969933158,
+   "water_saved_kL_per_yr": 58.29792567807605,
+   "capital_cost_Rs": 119000.0,
+   "payback_yrs_Municipal_tariff": 136.0826005566919,
+   "payback_yrs_High_slab": 68.04130027834594,
+   "payback_yrs_Tanker_water": 20.412390083503784
+  },
+  {
+   "index": 69,
+   "tank_m3": 13.51,
+   "reliability_pct": 71.6487721076123,
+   "water_saved_kL_per_yr": 58.8415540933766,
+   "capital_cost_Rs": 123080.0,
+   "payback_yrs_Municipal_tariff": 139.44793708732027,
+   "payback_yrs_High_slab": 69.72396854366013,
+   "payback_yrs_Tanker_water": 20.917190563098043
+  },
+  {
+   "index": 70,
+   "tank_m3": 14.03,
+   "reliability_pct": 72.3236929768113,
+   "water_saved_kL_per_yr": 59.39583285720628,
+   "capital_cost_Rs": 127240.0,
+   "payback_yrs_Municipal_tariff": 142.8158552311216,
+   "payback_yrs_High_slab": 71.4079276155608,
+   "payback_yrs_Tanker_water": 21.422378284668238
+  },
+  {
+   "index": 71,
+   "tank_m3": 14.58,
+   "reliability_pct": 73.03750222733737,
+   "water_saved_kL_per_yr": 59.98204870420081,
+   "capital_cost_Rs": 131640.0,
+   "payback_yrs_Municipal_tariff": 146.310441033425,
+   "payback_yrs_High_slab": 73.1552205167125,
+   "payback_yrs_Tanker_water": 21.946566155013755
+  },
+  {
+   "index": 72,
+   "tank_m3": 15.15,
+   "reliability_pct": 73.77726817788258,
+   "water_saved_kL_per_yr": 60.589581491086065,
+   "capital_cost_Rs": 136200.0,
+   "payback_yrs_Municipal_tariff": 149.86074794617699,
+   "payback_yrs_High_slab": 74.93037397308849,
+   "payback_yrs_Tanker_water": 22.47911219192655
+  },
+  {
+   "index": 73,
+   "tank_m3": 15.74,
+   "reliability_pct": 74.52505392839616,
+   "water_saved_kL_per_yr": 61.20370053869535,
+   "capital_cost_Rs": 140920.0,
+   "payback_yrs_Municipal_tariff": 153.49834379257825,
+   "payback_yrs_High_slab": 76.74917189628913,
+   "payback_yrs_Tanker_water": 23.024751568886742
+  },
+  {
+   "index": 74,
+   "tank_m3": 16.35,
+   "reliability_pct": 75.29190973718924,
+   "water_saved_kL_per_yr": 61.833480871666666,
+   "capital_cost_Rs": 145800.0,
+   "payback_yrs_Municipal_tariff": 157.1963904178957,
+   "payback_yrs_High_slab": 78.59819520894786,
+   "payback_yrs_Tanker_water": 23.579458562684355
+  },
+  {
+   "index": 75,
+   "tank_m3": 16.99,
+   "reliability_pct": 76.09647650172309,
+   "water_saved_kL_per_yr": 62.49423132704008,
+   "capital_cost_Rs": 150920.0,
+   "payback_yrs_Municipal_tariff": 160.99619308350438,
+   "payback_yrs_High_slab": 80.49809654175219,
+   "payback_yrs_Tanker_water": 24.149428962525658
+  },
+  {
+   "index": 76,
+   "tank_m3": 17.66,
+   "reliability_pct": 76.91919358093448,
+   "water_saved_kL_per_yr": 63.16988772834244,
+   "capital_cost_Rs": 156280.0,
+   "payback_yrs_Municipal_tariff": 164.93090365256614,
+   "payback_yrs_High_slab": 82.46545182628307,
+   "payback_yrs_Tanker_water": 24.73963554788492
+  },
+  {
+   "index": 77,
+   "tank_m3": 18.34,
+   "reliability_pct": 77.72764003369349,
+   "water_saved_kL_per_yr": 63.83382437767078,
+   "capital_cost_Rs": 161720.0,
+   "payback_yrs_Municipal_tariff": 168.89687306757494,
+   "payback_yrs_High_slab": 84.44843653378747,
+   "payback_yrs_Tanker_water": 25.33453096013624
+  },
+  {
+   "index": 78,
+   "tank_m3": 19.06,
+   "reliability_pct": 78.57441000150546,
+   "water_saved_kL_per_yr": 64.52923421373636,
+   "capital_cost_Rs": 167480.0,
+   "payback_yrs_Municipal_tariff": 173.02751953248136,
+   "payback_yrs_High_slab": 86.51375976624068,
+   "payback_yrs_Tanker_water": 25.954127929872204
+  },
+  {
+   "index": 79,
+   "tank_m3": 19.8,
+   "reliability_pct": 79.41741801664296,
+   "water_saved_kL_per_yr": 65.22155454616804,
+   "capital_cost_Rs": 173400.0,
+   "payback_yrs_Municipal_tariff": 177.24201884542762,
+   "payback_yrs_High_slab": 88.62100942271381,
+   "payback_yrs_Tanker_water": 26.58630282681414
+  },
+  {
+   "index": 80,
+   "tank_m3": 20.58,
+   "reliability_pct": 80.30327678246874,
+   "water_saved_kL_per_yr": 65.94906605760245,
+   "capital_cost_Rs": 179640.0,
+   "payback_yrs_Municipal_tariff": 181.59468686849485,
+   "payback_yrs_High_slab": 90.79734343424742,
+   "payback_yrs_Tanker_water": 27.23920303027423
+  },
+  {
+   "index": 81,
+   "tank_m3": 21.38,
+   "reliability_pct": 81.18545462582583,
+   "water_saved_kL_per_yr": 66.67355461145947,
+   "capital_cost_Rs": 186040.0,
+   "payback_yrs_Municipal_tariff": 186.0207804870054,
+   "payback_yrs_High_slab": 93.0103902435027,
+   "payback_yrs_Tanker_water": 27.903117073050808
+  },
+  {
+   "index": 82,
+   "tank_m3": 22.21,
+   "reliability_pct": 82.06744783006324,
+   "water_saved_kL_per_yr": 67.39789153043944,
+   "capital_cost_Rs": 192680.0,
+   "payback_yrs_Municipal_tariff": 190.5895428128029,
+   "payback_yrs_High_slab": 95.29477140640145,
+   "payback_yrs_Tanker_water": 28.588431421920436
+  },
+  {
+   "index": 83,
+   "tank_m3": 23.08,
+   "reliability_pct": 82.93401864477825,
+   "water_saved_kL_per_yr": 68.10956281202414,
+   "capital_cost_Rs": 199640.0,
+   "payback_yrs_Municipal_tariff": 195.41064108818048,
+   "payback_yrs_High_slab": 97.70532054409024,
+   "payback_yrs_Tanker_water": 29.31159616322707
+  },
+  {
+   "index": 84,
+   "tank_m3": 23.98,
+   "reliability_pct": 83.80993251058655,
+   "water_saved_kL_per_yr": 68.8289070743192,
+   "capital_cost_Rs": 206840.0,
+   "payback_yrs_Municipal_tariff": 200.34218062541748,
+   "payback_yrs_High_slab": 100.17109031270874,
+   "payback_yrs_Tanker_water": 30.051327093812624
+  },
+  {
+   "index": 85,
+   "tank_m3": 24.92,
+   "reliability_pct": 84.72479882511443,
+   "water_saved_kL_per_yr": 69.58024103512523,
+   "capital_cost_Rs": 214360.0,
+   "payback_yrs_Municipal_tariff": 205.38397760727085,
+   "payback_yrs_High_slab": 102.69198880363543,
+   "payback_yrs_Tanker_water": 30.807596641090626
+  },
+  {
+   "index": 86,
+   "tank_m3": 25.89,
+   "reliability_pct": 85.70236728725538,
+   "water_saved_kL_per_yr": 70.38306913465848,
+   "capital_cost_Rs": 222120.0,
+   "payback_yrs_Municipal_tariff": 210.39150724827013,
+   "payback_yrs_High_slab": 105.19575362413507,
+   "payback_yrs_Tanker_water": 31.558726087240526
+  },
+  {
+   "index": 87,
+   "tank_m3": 26.9,
+   "reliability_pct": 86.64476001521516,
+   "water_saved_kL_per_yr": 71.15700916249544,
+   "capital_cost_Rs": 230200.0,
+   "payback_yrs_Municipal_tariff": 215.67329553748863,
+   "payback_yrs_High_slab": 107.83664776874431,
+   "payback_yrs_Tanker_water": 32.350994330623294
+  },
+  {
+   "index": 88,
+   "tank_m3": 27.95,
+   "reliability_pct": 87.6241580074135,
+   "water_saved_kL_per_yr": 71.96133976358833,
+   "capital_cost_Rs": 238600.0,
+   "payback_yrs_Municipal_tariff": 221.04461532990067,
+   "payback_yrs_High_slab": 110.52230766495033,
+   "payback_yrs_Tanker_water": 33.1566922994851
+  },
+  {
+   "index": 89,
+   "tank_m3": 29.04,
+   "reliability_pct": 88.64086639931466,
+   "water_saved_kL_per_yr": 72.79631153043717,
+   "capital_cost_Rs": 247320.0,
+   "payback_yrs_Municipal_tariff": 226.49499203137694,
+   "payback_yrs_High_slab": 113.24749601568847,
+   "payback_yrs_Tanker_water": 33.97424880470654
+  },
+  {
+   "index": 90,
+   "tank_m3": 30.17,
+   "reliability_pct": 89.69488519091857,
+   "water_saved_kL_per_yr": 73.66192446304188,
+   "capital_cost_Rs": 256360.0,
+   "payback_yrs_Municipal_tariff": 232.01493568419465,
+   "payback_yrs_High_slab": 116.00746784209733,
+   "payback_yrs_Tanker_water": 34.8022403526292
+  },
+  {
+   "index": 91,
+   "tank_m3": 31.35,
+   "reliability_pct": 90.79554198215104,
+   "water_saved_kL_per_yr": 74.56583885284154,
+   "capital_cost_Rs": 265800.0,
+   "payback_yrs_Municipal_tariff": 237.64233424599541,
+   "payback_yrs_High_slab": 118.82116712299771,
+   "payback_yrs_Tanker_water": 35.646350136899315
+  },
+  {
+   "index": 92,
+   "tank_m3": 32.57,
+   "reliability_pct": 91.91469968856065,
+   "water_saved_kL_per_yr": 75.48494711923044,
+   "capital_cost_Rs": 275560.0,
+   "payback_yrs_Municipal_tariff": 243.3686101369286,
+   "payback_yrs_High_slab": 121.6843050684643,
+   "payback_yrs_Tanker_water": 36.505291520539295
+  },
+  {
+   "index": 93,
+   "tank_m3": 33.85,
+   "reliability_pct": 93.00233128473245,
+   "water_saved_kL_per_yr": 76.37816456758652,
+   "capital_cost_Rs": 285800.0,
+   "payback_yrs_Municipal_tariff": 249.46047657996766,
+   "payback_yrs_High_slab": 124.73023828998383,
+   "payback_yrs_Tanker_water": 37.41907148699514
+  },
+  {
+   "index": 94,
+   "tank_m3": 35.17,
+   "reliability_pct": 94.04919198075926,
+   "water_saved_kL_per_yr": 77.23789891419854,
+   "capital_cost_Rs": 296360.0,
+   "payback_yrs_Municipal_tariff": 255.7984307066821,
+   "payback_yrs_High_slab": 127.89921535334105,
+   "payback_yrs_Tanker_water": 38.36976460600232
+  },
+  {
+   "index": 95,
+   "tank_m3": 36.54,
+   "reliability_pct": 95.00428531499364,
+   "water_saved_kL_per_yr": 78.02226931493851,
+   "capital_cost_Rs": 307320.0,
+   "payback_yrs_Municipal_tariff": 262.59169567729134,
+   "payback_yrs_High_slab": 131.29584783864567,
+   "payback_yrs_Tanker_water": 39.388754351593704
+  },
+  {
+   "index": 96,
+   "tank_m3": 37.96,
+   "reliability_pct": 95.88428336341156,
+   "water_saved_kL_per_yr": 78.74496771220174,
+   "capital_cost_Rs": 318680.0,
+   "payback_yrs_Municipal_tariff": 269.7992513119199,
+   "payback_yrs_High_slab": 134.89962565595994,
+   "payback_yrs_Tanker_water": 40.46988769678798
+  },
+  {
+   "index": 97,
+   "tank_m3": 39.45,
+   "reliability_pct": 96.70554562638588,
+   "water_saved_kL_per_yr": 79.4194293456694,
+   "capital_cost_Rs": 330600.0,
+   "payback_yrs_Municipal_tariff": 277.5139557358429,
+   "payback_yrs_High_slab": 138.75697786792145,
+   "payback_yrs_Tanker_water": 41.627093360376435
+  },
+  {
+   "index": 98,
+   "tank_m3": 40.98,
+   "reliability_pct": 97.49466375174455,
+   "water_saved_kL_per_yr": 80.06749260612021,
+   "capital_cost_Rs": 342840.0,
+   "payback_yrs_Municipal_tariff": 285.45917020827164,
+   "payback_yrs_High_slab": 142.72958510413582,
+   "payback_yrs_Tanker_water": 42.81887553124074
+  },
+  {
+   "index": 99,
+   "tank_m3": 42.58,
+   "reliability_pct": 98.1684457670734,
+   "water_saved_kL_per_yr": 80.62083608620904,
+   "capital_cost_Rs": 355640.0,
+   "payback_yrs_Municipal_tariff": 294.08443876692866,
+   "payback_yrs_High_slab": 147.04221938346433,
+   "payback_yrs_Tanker_water": 44.1126658150393
+  },
+  {
+   "index": 100,
+   "tank_m3": 44.25,
+   "reliability_pct": 98.65471706471708,
+   "water_saved_kL_per_yr": 81.0201863893989,
+   "capital_cost_Rs": 369000.0,
+   "payback_yrs_Municipal_tariff": 303.62803513889213,
+   "payback_yrs_High_slab": 151.81401756944607,
+   "payback_yrs_Tanker_water": 45.54420527083382
+  },
+  {
+   "index": 101,
+   "tank_m3": 45.97,
+   "reliability_pct": 99.03533809639222,
+   "water_saved_kL_per_yr": 81.33277141166212,
+   "capital_cost_Rs": 382760.0,
+   "payback_yrs_Municipal_tariff": 313.7398725069691,
+   "payback_yrs_High_slab": 156.86993625348455,
+   "payback_yrs_Tanker_water": 47.06098087604536
+  },
+  {
+   "index": 102,
+   "tank_m3": 47.77,
+   "reliability_pct": 99.33888583764588,
+   "water_saved_kL_per_yr": 81.58205999416667,
+   "capital_cost_Rs": 397160.0,
+   "payback_yrs_Municipal_tariff": 324.5484771434618,
+   "payback_yrs_High_slab": 162.2742385717309,
+   "payback_yrs_Tanker_water": 48.68227157151928
+  },
+  {
+   "index": 103,
+   "tank_m3": 49.63,
+   "reliability_pct": 99.48987518315576,
+   "water_saved_kL_per_yr": 81.70605999416667,
+   "capital_cost_Rs": 412040.0,
+   "payback_yrs_Municipal_tariff": 336.19701323616,
+   "payback_yrs_High_slab": 168.09850661808,
+   "payback_yrs_Tanker_water": 50.429551985424
+  },
+  {
+   "index": 104,
+   "tank_m3": 50.0,
+   "reliability_pct": 99.5199106981228,
+   "water_saved_kL_per_yr": 81.73072666083334,
+   "capital_cost_Rs": 415000.0,
+   "payback_yrs_Municipal_tariff": 338.50998023641665,
+   "payback_yrs_High_slab": 169.25499011820833,
+   "payback_yrs_Tanker_water": 50.7764970354625
+  },
+  {
+   "index": 105,
+   "tank_m3": 51.57,
+   "reliability_pct": 99.64735869406393,
+   "water_saved_kL_per_yr": 81.8353933275,
+   "capital_cost_Rs": 427560.0,
+   "payback_yrs_Municipal_tariff": 348.30895094410823,
+   "payback_yrs_High_slab": 174.15447547205412,
+   "payback_yrs_Tanker_water": 52.24634264161624
+  },
+  {
+   "index": 106,
+   "tank_m3": 53.58,
+   "reliability_pct": 99.78267382952815,
+   "water_saved_kL_per_yr": 81.9465208825,
+   "capital_cost_Rs": 443640.0,
+   "payback_yrs_Municipal_tariff": 360.9183121075744,
+   "payback_yrs_High_slab": 180.4591560537872,
+   "payback_yrs_Tanker_water": 54.13774681613617
+  },
+  {
+   "index": 107,
+   "tank_m3": 55.67,
+   "reliability_pct": 99.86750386504313,
+   "water_saved_kL_per_yr": 82.01618754916667,
+   "capital_cost_Rs": 460360.0,
+   "payback_yrs_Municipal_tariff": 374.20255176172844,
+   "payback_yrs_High_slab": 187.10127588086422,
+   "payback_yrs_Tanker_water": 56.13038276425926
+  },
+  {
+   "index": 108,
+   "tank_m3": 57.84,
+   "reliability_pct": 99.95558098325724,
+   "water_saved_kL_per_yr": 82.0885208825,
+   "capital_cost_Rs": 477720.0,
+   "payback_yrs_Municipal_tariff": 387.97141984793024,
+   "payback_yrs_High_slab": 193.98570992396512,
+   "payback_yrs_Tanker_water": 58.19571297718953
+  },
+  {
+   "index": 109,
+   "tank_m3": 60.1,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 495800.0,
+   "payback_yrs_Municipal_tariff": 402.47590055809235,
+   "payback_yrs_High_slab": 201.23795027904617,
+   "payback_yrs_Tanker_water": 60.371385083713854
+  },
+  {
+   "index": 110,
+   "tank_m3": 62.44,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 514520.0,
+   "payback_yrs_Municipal_tariff": 417.6722475900558,
+   "payback_yrs_High_slab": 208.8361237950279,
+   "payback_yrs_Tanker_water": 62.65083713850837
+  },
+  {
+   "index": 111,
+   "tank_m3": 64.88,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 534040.0,
+   "payback_yrs_Municipal_tariff": 433.5180111618468,
+   "payback_yrs_High_slab": 216.7590055809234,
+   "payback_yrs_Tanker_water": 65.02770167427701
+  },
+  {
+   "index": 112,
+   "tank_m3": 67.41,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 554280.0,
+   "payback_yrs_Municipal_tariff": 449.9482496194825,
+   "payback_yrs_High_slab": 224.97412480974126,
+   "payback_yrs_Tanker_water": 67.49223744292237
+  },
+  {
+   "index": 113,
+   "tank_m3": 70.04,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 575320.0,
+   "payback_yrs_Municipal_tariff": 467.0279046169457,
+   "payback_yrs_High_slab": 233.51395230847285,
+   "payback_yrs_Tanker_water": 70.05418569254185
+  },
+  {
+   "index": 114,
+   "tank_m3": 72.78,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 597240.0,
+   "payback_yrs_Municipal_tariff": 484.82191780821915,
+   "payback_yrs_High_slab": 242.41095890410958,
+   "payback_yrs_Tanker_water": 72.72328767123288
+  },
+  {
+   "index": 115,
+   "tank_m3": 75.62,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 619960.0,
+   "payback_yrs_Municipal_tariff": 503.26534753932015,
+   "payback_yrs_High_slab": 251.63267376966007,
+   "payback_yrs_Tanker_water": 75.48980213089803
+  },
+  {
+   "index": 116,
+   "tank_m3": 78.57,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 643560.0,
+   "payback_yrs_Municipal_tariff": 522.4231354642313,
+   "payback_yrs_High_slab": 261.21156773211567,
+   "payback_yrs_Tanker_water": 78.3634703196347
+  },
+  {
+   "index": 117,
+   "tank_m3": 81.63,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 668040.0,
+   "payback_yrs_Municipal_tariff": 542.2952815829528,
+   "payback_yrs_High_slab": 271.1476407914764,
+   "payback_yrs_Tanker_water": 81.34429223744293
+  },
+  {
+   "index": 118,
+   "tank_m3": 84.82,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 693560.0,
+   "payback_yrs_Municipal_tariff": 563.01166920345,
+   "payback_yrs_High_slab": 281.505834601725,
+   "payback_yrs_Tanker_water": 84.45175038051751
+  },
+  {
+   "index": 119,
+   "tank_m3": 88.13,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 720040.0,
+   "payback_yrs_Municipal_tariff": 584.5073566717402,
+   "payback_yrs_High_slab": 292.2536783358701,
+   "payback_yrs_Tanker_water": 87.67610350076103
+  },
+  {
+   "index": 120,
+   "tank_m3": 91.57,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 747560.0,
+   "payback_yrs_Municipal_tariff": 606.8472856418061,
+   "payback_yrs_High_slab": 303.42364282090307,
+   "payback_yrs_Tanker_water": 91.02709284627093
+  },
+  {
+   "index": 121,
+   "tank_m3": 95.14,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 776120.0,
+   "payback_yrs_Municipal_tariff": 630.0314561136479,
+   "payback_yrs_High_slab": 315.01572805682395,
+   "payback_yrs_Tanker_water": 94.50471841704719
+  },
+  {
+   "index": 122,
+   "tank_m3": 98.85,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 805800.0,
+   "payback_yrs_Municipal_tariff": 654.1248097412481,
+   "payback_yrs_High_slab": 327.06240487062405,
+   "payback_yrs_Tanker_water": 98.11872146118722
+  },
+  {
+   "index": 123,
+   "tank_m3": 100.0,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 815000.0,
+   "payback_yrs_Municipal_tariff": 661.5930999492643,
+   "payback_yrs_High_slab": 330.79654997463217,
+   "payback_yrs_Tanker_water": 99.23896499238965
+  },
+  {
+   "index": 124,
+   "tank_m3": 102.71,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 836680.0,
+   "payback_yrs_Municipal_tariff": 679.1922881785896,
+   "payback_yrs_High_slab": 339.5961440892948,
+   "payback_yrs_Tanker_water": 101.87884322678843
+  },
+  {
+   "index": 125,
+   "tank_m3": 106.72,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 868760.0,
+   "payback_yrs_Municipal_tariff": 705.2338914256723,
+   "payback_yrs_High_slab": 352.6169457128361,
+   "payback_yrs_Tanker_water": 105.78508371385084
+  },
+  {
+   "index": 126,
+   "tank_m3": 110.88,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 902040.0,
+   "payback_yrs_Municipal_tariff": 732.2496194824962,
+   "payback_yrs_High_slab": 366.1248097412481,
+   "payback_yrs_Tanker_water": 109.83744292237444
+  },
+  {
+   "index": 127,
+   "tank_m3": 115.21,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 936680.0,
+   "payback_yrs_Municipal_tariff": 760.3693556570269,
+   "payback_yrs_High_slab": 380.18467782851343,
+   "payback_yrs_Tanker_water": 114.05540334855404
+  },
+  {
+   "index": 128,
+   "tank_m3": 119.71,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 972680.0,
+   "payback_yrs_Municipal_tariff": 789.5930999492643,
+   "payback_yrs_High_slab": 394.79654997463217,
+   "payback_yrs_Tanker_water": 118.43896499238966
+  },
+  {
+   "index": 129,
+   "tank_m3": 124.38,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1010040.0,
+   "payback_yrs_Municipal_tariff": 819.9208523592085,
+   "payback_yrs_High_slab": 409.96042617960427,
+   "payback_yrs_Tanker_water": 122.98812785388128
+  },
+  {
+   "index": 130,
+   "tank_m3": 129.23,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1048840.0,
+   "payback_yrs_Municipal_tariff": 851.4175545408422,
+   "payback_yrs_High_slab": 425.7087772704211,
+   "payback_yrs_Tanker_water": 127.71263318112634
+  },
+  {
+   "index": 131,
+   "tank_m3": 134.28,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1089240.0,
+   "payback_yrs_Municipal_tariff": 884.2130898021309,
+   "payback_yrs_High_slab": 442.10654490106543,
+   "payback_yrs_Tanker_water": 132.63196347031965
+  },
+  {
+   "index": 132,
+   "tank_m3": 139.52,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1131160.0,
+   "payback_yrs_Municipal_tariff": 918.2425164890918,
+   "payback_yrs_High_slab": 459.1212582445459,
+   "payback_yrs_Tanker_water": 137.73637747336377
+  },
+  {
+   "index": 133,
+   "tank_m3": 144.96,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1174680.0,
+   "payback_yrs_Municipal_tariff": 953.5707762557078,
+   "payback_yrs_High_slab": 476.7853881278539,
+   "payback_yrs_Tanker_water": 143.03561643835616
+  },
+  {
+   "index": 134,
+   "tank_m3": 150.62,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1219960.0,
+   "payback_yrs_Municipal_tariff": 990.3277524099442,
+   "payback_yrs_High_slab": 495.1638762049721,
+   "payback_yrs_Tanker_water": 148.54916286149162
+  },
+  {
+   "index": 135,
+   "tank_m3": 156.49,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1266920.0,
+   "payback_yrs_Municipal_tariff": 1028.4485032978184,
+   "payback_yrs_High_slab": 514.2242516489092,
+   "payback_yrs_Tanker_water": 154.26727549467276
+  },
+  {
+   "index": 136,
+   "tank_m3": 162.6,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1315800.0,
+   "payback_yrs_Municipal_tariff": 1068.1278538812785,
+   "payback_yrs_High_slab": 534.0639269406392,
+   "payback_yrs_Tanker_water": 160.21917808219177
+  },
+  {
+   "index": 137,
+   "tank_m3": 168.95,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1366600.0,
+   "payback_yrs_Municipal_tariff": 1109.3658041603246,
+   "payback_yrs_High_slab": 554.6829020801623,
+   "payback_yrs_Tanker_water": 166.4048706240487
+  },
+  {
+   "index": 138,
+   "tank_m3": 175.54,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1419320.0,
+   "payback_yrs_Municipal_tariff": 1152.1623541349568,
+   "payback_yrs_High_slab": 576.0811770674784,
+   "payback_yrs_Tanker_water": 172.82435312024353
+  },
+  {
+   "index": 139,
+   "tank_m3": 182.39,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1474120.0,
+   "payback_yrs_Municipal_tariff": 1196.6473871131404,
+   "payback_yrs_High_slab": 598.3236935565702,
+   "payback_yrs_Tanker_water": 179.4971080669711
+  },
+  {
+   "index": 140,
+   "tank_m3": 189.51,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1531080.0,
+   "payback_yrs_Municipal_tariff": 1242.8858447488585,
+   "payback_yrs_High_slab": 621.4429223744293,
+   "payback_yrs_Tanker_water": 186.43287671232878
+  },
+  {
+   "index": 141,
+   "tank_m3": 196.9,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1590200.0,
+   "payback_yrs_Municipal_tariff": 1290.8777270421106,
+   "payback_yrs_High_slab": 645.4388635210553,
+   "payback_yrs_Tanker_water": 193.63165905631658
+  },
+  {
+   "index": 142,
+   "tank_m3": 204.58,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1651640.0,
+   "payback_yrs_Municipal_tariff": 1340.7529173008625,
+   "payback_yrs_High_slab": 670.3764586504312,
+   "payback_yrs_Tanker_water": 201.11293759512938
+  },
+  {
+   "index": 143,
+   "tank_m3": 212.57,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1715560.0,
+   "payback_yrs_Municipal_tariff": 1392.6412988330796,
+   "payback_yrs_High_slab": 696.3206494165398,
+   "payback_yrs_Tanker_water": 208.89619482496195
+  },
+  {
+   "index": 144,
+   "tank_m3": 220.86,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1781880.0,
+   "payback_yrs_Municipal_tariff": 1446.4779299847794,
+   "payback_yrs_High_slab": 723.2389649923897,
+   "payback_yrs_Tanker_water": 216.9716894977169
+  },
+  {
+   "index": 145,
+   "tank_m3": 229.48,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1850840.0,
+   "payback_yrs_Municipal_tariff": 1502.4576357179096,
+   "payback_yrs_High_slab": 751.2288178589548,
+   "payback_yrs_Tanker_water": 225.36864535768646
+  },
+  {
+   "index": 146,
+   "tank_m3": 238.44,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1922520.0,
+   "payback_yrs_Municipal_tariff": 1560.6453576864535,
+   "payback_yrs_High_slab": 780.3226788432268,
+   "payback_yrs_Tanker_water": 234.09680365296805
+  },
+  {
+   "index": 147,
+   "tank_m3": 247.74,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 1996920.0,
+   "payback_yrs_Municipal_tariff": 1621.041095890411,
+   "payback_yrs_High_slab": 810.5205479452055,
+   "payback_yrs_Tanker_water": 243.15616438356165
+  },
+  {
+   "index": 148,
+   "tank_m3": 257.41,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 2074280.0000000002,
+   "payback_yrs_Municipal_tariff": 1683.8396752917304,
+   "payback_yrs_High_slab": 841.9198376458652,
+   "payback_yrs_Tanker_water": 252.57595129375954
+  },
+  {
+   "index": 149,
+   "tank_m3": 267.45,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 2154600.0,
+   "payback_yrs_Municipal_tariff": 1749.041095890411,
+   "payback_yrs_High_slab": 874.5205479452055,
+   "payback_yrs_Tanker_water": 262.35616438356163
+  },
+  {
+   "index": 150,
+   "tank_m3": 277.89,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 2238120.0,
+   "payback_yrs_Municipal_tariff": 1816.8401826484019,
+   "payback_yrs_High_slab": 908.4200913242009,
+   "payback_yrs_Tanker_water": 272.5260273972603
+  },
+  {
+   "index": 151,
+   "tank_m3": 288.73,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 2324840.0,
+   "payback_yrs_Municipal_tariff": 1887.2369355657027,
+   "payback_yrs_High_slab": 943.6184677828513,
+   "payback_yrs_Tanker_water": 283.0855403348554
+  },
+  {
+   "index": 152,
+   "tank_m3": 300.0,
+   "reliability_pct": 100.0,
+   "water_saved_kL_per_yr": 82.125,
+   "capital_cost_Rs": 2415000.0,
+   "payback_yrs_Municipal_tariff": 1960.4261796042617,
+   "payback_yrs_High_slab": 980.2130898021309,
+   "payback_yrs_Tanker_water": 294.06392694063925
+  }
+ ],
+ "breakeven_price_10yr": 172.502992453245,
+ "knee_tank_m3": 15.15,
+ "knee_reliability": 73.77726817788258,
+ "generator_params": [
+  {
+   "index": 1,
+   "p01": 0.074,
+   "p11": 0.471,
+   "gamma_shape": 0.629,
+   "gamma_scale_mm": 15.415
+  },
+  {
+   "index": 2,
+   "p01": 0.096,
+   "p11": 0.493,
+   "gamma_shape": 0.698,
+   "gamma_scale_mm": 12.775
+  },
+  {
+   "index": 3,
+   "p01": 0.089,
+   "p11": 0.457,
+   "gamma_shape": 0.805,
+   "gamma_scale_mm": 10.426
+  },
+  {
+   "index": 4,
+   "p01": 0.083,
+   "p11": 0.378,
+   "gamma_shape": 0.704,
+   "gamma_scale_mm": 7.604
+  },
+  {
+   "index": 5,
+   "p01": 0.121,
+   "p11": 0.367,
+   "gamma_shape": 0.711,
+   "gamma_scale_mm": 9.093
+  },
+  {
+   "index": 6,
+   "p01": 0.23,
+   "p11": 0.583,
+   "gamma_shape": 0.722,
+   "gamma_scale_mm": 16.686
+  },
+  {
+   "index": 7,
+   "p01": 0.445,
+   "p11": 0.686,
+   "gamma_shape": 0.684,
+   "gamma_scale_mm": 22.088
+  },
+  {
+   "index": 8,
+   "p01": 0.423,
+   "p11": 0.73,
+   "gamma_shape": 0.741,
+   "gamma_scale_mm": 18.509
+  },
+  {
+   "index": 9,
+   "p01": 0.211,
+   "p11": 0.588,
+   "gamma_shape": 0.616,
+   "gamma_scale_mm": 26.221
+  },
+  {
+   "index": 10,
+   "p01": 0.035,
+   "p11": 0.46,
+   "gamma_shape": 0.638,
+   "gamma_scale_mm": 15.665
+  },
+  {
+   "index": 11,
+   "p01": 0.023,
+   "p11": 0.367,
+   "gamma_shape": 0.848,
+   "gamma_scale_mm": 7.73
+  },
+  {
+   "index": 12,
+   "p01": 0.036,
+   "p11": 0.34,
+   "gamma_shape": 0.688,
+   "gamma_scale_mm": 14.903
+  }
+ ],
+ "validation": [
+  {
+   "index": 0,
+   "statistic": "Annual rainfall (mm)",
+   "observed_mean": 1129.4,
+   "synthetic_mean": 1116.1,
+   "observed_sd": 278.5,
+   "synthetic_sd": 273.2
+  },
+  {
+   "index": 1,
+   "statistic": "Monsoon Jun-Sep (mm)",
+   "observed_mean": 892.3,
+   "synthetic_mean": 882.2,
+   "observed_sd": 264.1,
+   "synthetic_sd": 231.8
+  },
+  {
+   "index": 2,
+   "statistic": "Wet days >= 1 mm",
+   "observed_mean": 83.6,
+   "synthetic_mean": 81.7,
+   "observed_sd": 18.1,
+   "synthetic_sd": 9.8
+  },
+  {
+   "index": 3,
+   "statistic": "Longest dry spell (days)",
+   "observed_mean": 67.3,
+   "synthetic_mean": 57.0,
+   "observed_sd": 21.3,
+   "synthetic_sd": 18.4
+  },
+  {
+   "index": 4,
+   "statistic": "Max 1-day rainfall (mm)",
+   "observed_mean": 98.8,
+   "synthetic_mean": 83.4,
+   "observed_sd": 46.7,
+   "synthetic_sd": 31.5
+  }
+ ],
+ "mc": [
+  {
+   "system": "Residential house",
+   "roof_m2": 150,
+   "demand_Lpd": 225,
+   "ref_tank_m3": 10.0,
+   "observed": 67.05815331761636,
+   "P10": 67.29205809849988,
+   "P50": 69.53544594040247,
+   "P90": 71.87610906362293,
+   "tank_for_80_median": 18.34,
+   "tank_for_80_in_90pct_of_futures": 20.58
+  },
+  {
+   "system": "Office / department block",
+   "roof_m2": 500,
+   "demand_Lpd": 1000,
+   "ref_tank_m3": 50.0,
+   "observed": 62.32551210639517,
+   "P10": 62.81574126930386,
+   "P50": 64.71367527201323,
+   "P90": 66.72346466884309,
+   "tank_for_80_median": 110.88,
+   "tank_for_80_in_90pct_of_futures": 115.21
+  },
+  {
+   "system": "Hostel block",
+   "roof_m2": 1000,
+   "demand_Lpd": 4500,
+   "ref_tank_m3": 100.0,
+   "observed": 39.088733745201594,
+   "P10": 39.76215615550062,
+   "P50": 41.23188172172409,
+   "P90": 42.61415662665687,
+   "tank_for_80_median": null,
+   "tank_for_80_in_90pct_of_futures": null
+  }
+ ],
+ "residential_yearly": {
+  "P5": 54.32504319370932,
+  "P10": 57.33667350612786,
+  "P50": 69.22941215920349,
+  "P90": 82.39308498085332,
+  "share_years_below_60": 17.316666666666666
+ },
+ "summary": [
+  "House (150 m2, 225 L/day, 10 m3): 30-year average 67 %, best year 83 % (2015), worst 55 % (2009); 7 of 30 years below 60 %.",
+  "Tank for 80 %: 21 m3 on average, 31 m3 in 9 of 10 years, 37 m3 in every year.",
+  "Year total vs reliability correlation r = 0.28: annual rainfall is a weak guide to tank performance.",
+  "1996-2010 vs 2011-2025: rain 1222 vs 1023 mm; reliability 66 % vs 68 %; tank for 80 % 22 vs 19 m3.",
+  "Random Forest (trained 1996-2015) predicts 2016-2025 yearly reliability with R2 = 0.987, MAE 2.4 points (linear 0.732).",
+  "Knee point (house): 15.2 m3 at 74 %. Water price for 10-year payback of 10 m3 tank: Rs 173/kL (tariff ~Rs 15/kL).",
+  "Backup check: across 200 synthetic records the house's long-term reliability stays within 67-72 % (P10-P90)."
+ ],
+ "sigma": 0.18,
+ "generator_params_full": [
+  [
+   0.07372175980975029,
+   0.47058823529411764,
+   0.6288887903107276,
+   15.41489970321908
+  ],
+  [
+   0.09568733153638814,
+   0.4925373134328358,
+   0.6975553387534348,
+   12.774608486674829
+  ],
+  [
+   0.08869987849331713,
+   0.45652173913043476,
+   0.8048898044783281,
+   10.425775911937354
+  ],
+  [
+   0.08302808302808302,
+   0.3783783783783784,
+   0.704356397247533,
+   7.6037707137802295
+  ],
+  [
+   0.12083847102342787,
+   0.36666666666666664,
+   0.7109874443750973,
+   9.092971031262499
+  ],
+  [
+   0.23027375201288244,
+   0.5825242718446602,
+   0.722269249036629,
+   16.68556726220492
+  ],
+  [
+   0.445,
+   0.6862745098039216,
+   0.6844578660410404,
+   22.087519373541234
+  ],
+  [
+   0.42265193370165743,
+   0.7295492487479132,
+   0.7410600372509922,
+   18.508572450770274
+  ],
+  [
+   0.21096345514950166,
+   0.5884146341463414,
+   0.615708972460154,
+   26.220999038705425
+  ],
+  [
+   0.034521158129175944,
+   0.4603174603174603,
+   0.6382500444772374,
+   15.665260691869664
+  ],
+  [
+   0.023333333333333334,
+   0.36666666666666664,
+   0.8479653837156509,
+   7.729616091495911
+  ],
+  [
+   0.036223929747530186,
+   0.34,
+   0.6878515982568972,
+   14.902726149037067
+  ]
+ ],
+ "generator_params_recent": [
+  [
+   0.06829268292682927,
+   0.46296296296296297,
+   0.8090173892300527,
+   15.83882506883497
+  ],
+  [
+   0.10242587601078167,
+   0.33962264150943394,
+   1.1938740805060484,
+   6.628736576942708
+  ],
+  [
+   0.09135802469135802,
+   0.36666666666666664,
+   0.8693139671020764,
+   9.388936802100979
+  ],
+  [
+   0.09343434343434344,
+   0.2962962962962963,
+   0.7672203545675604,
+   6.280508505252172
+  ],
+  [
+   0.12219451371571072,
+   0.28125,
+   0.7153266722944781,
+   9.692150453589067
+  ],
+  [
+   0.21406727828746178,
+   0.45528455284552843,
+   0.7140032571259394,
+   17.154592501353935
+  ],
+  [
+   0.3898305084745763,
+   0.6069868995633187,
+   0.6682508242661871,
+   27.19964772650519
+  ],
+  [
+   0.417910447761194,
+   0.6628787878787878,
+   0.6594832306128013,
+   19.893573306006864
+  ],
+  [
+   0.19488817891373802,
+   0.5401459854014599,
+   0.6741107835164061,
+   22.406079785893834
+  ],
+  [
+   0.031746031746031744,
+   0.375,
+   0.9553763537125809,
+   10.34321728708406
+  ],
+  [
+   0.02054794520547945,
+   0.3333333333333333,
+   1.1801810899502603,
+   5.627610928997274
+  ],
+  [
+   0.03644646924829157,
+   0.34615384615384615,
+   0.6424324915992831,
+   16.46026958206203
+  ]
+ ]
+}
