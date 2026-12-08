@@ -42,7 +42,7 @@ def simulate(rnet, years, A, D, S, C, eta):
 def run(A, D, S, C, eta, ff):
     x = df.rain.values; yrs = df.year.values; rn = net_rain(x, ff)
     rel, ov, level = simulate(rn, yrs, A, D, [S], C, eta)
-    tanks = np.geomspace(0.5, 300, 90) * 1000
+    tanks = np.unique(np.r_[np.round(np.geomspace(1, 300, 150), 2), 10, 50, 100]) * 1000
     rel_t, _, _ = simulate(rn, yrs, A, D, tanks, C, eta)
     return rel[:, 0], ov[0], level, tanks, rel_t, rn.sum() / 31 * A * C * eta / 1000
 
