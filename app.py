@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 st.set_page_config(page_title="Rooftop rainwater tank designer, Chandigarh", page_icon="💧", layout="wide", initial_sidebar_state="collapsed")
 CSV = "chandigarh_30years_rainfall_30.77_76.79.csv"; RES = "results_final.json"
 # One palette for the whole app: teal accent (water), red only for the worst year. Charts follow the light or dark theme.
-DARK = (st.context.theme.type == "dark") if getattr(st.context, "theme", None) else False
+DARK = False  # charts always use the light style, also in dark mode
 if DARK:
     INK, PANEL, GRIDC, TEAL, TEAL_L, RED, AMBER, GREY = "#e4eaec", "#30363a", "#6f7c82", "#4fb3bd", "#2f7f88", "#e0685f", "#e0a04a", "#9aa8ae"
 else:
@@ -44,6 +44,15 @@ st.markdown("""<style>
   [data-testid="stMetric"] {padding: .6rem .75rem;}
 }
 </style>""", unsafe_allow_html=True)
+
+# Light theme by default: on a first visit, store "Light" as the chosen theme and reload once.
+# Visitors can still pick Dark (grey) in the ⋮ menu > Settings, and that choice is remembered.
+st.html("""<script>
+try { const k = "stActiveTheme-" + window.location.pathname + "-v2";
+      if (!window.localStorage.getItem("rwhLightDefault")) {
+        window.localStorage.setItem("rwhLightDefault", "1");
+        window.localStorage.setItem(k, JSON.stringify("Light")); window.location.reload(); } } catch (e) {}
+</script>""", unsafe_allow_javascript=True)
 
 def show(fig):
     fig.tight_layout(); st.pyplot(fig, width="stretch"); plt.close(fig)

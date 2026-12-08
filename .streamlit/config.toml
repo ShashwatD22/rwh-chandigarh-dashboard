@@ -1,4 +1,5 @@
 [theme]
+base = "light"
 showWidgetBorder = true
 baseRadius = "0.5rem"
 baseFontSize = 15
